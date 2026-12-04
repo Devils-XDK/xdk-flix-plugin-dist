@@ -1,0 +1,45 @@
+{
+  "tag_name": "v3.0.3.6",
+  "name": "XDKNet 3.0.3.6",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.3.6",
+  "channel": "linux",
+  "body": "XDKNet 3.0.3.6 brings the Windows, macOS and Linux apps into the same\nrelease as the Android TV app and the server plugin, under the same version,\nwith the same features. Update the server plugin to 3.0.3.6 along with the\napps.\n\n## Desktop apps\n\n- Windows (x64 and ARM64), macOS and Linux builds ship with every release\n  from now on, numbered like the TV app and the plugin, and an installed copy\n  offers each new release itself (Settings > About > Check for updates).\n  On Linux the update matches how it was installed: AppImage, deb, rpm,\n  Flatpak, Snap or tarball.\n- Skipping and scrubbing land faster on the desktop and phone player, the\n  way they do on Android TV.\n- Live TV takes the movie player's keyboard and mouse controls: Space or K to\n  pause, Shift+N and Shift+P to change channel, arrows and J/L to scrub when\n  the channel can rewind, Up and Down for volume, M to mute, F or a\n  double-click for fullscreen, and the scroll wheel as set in Playback.\n- Double-click toggles fullscreen in the movie player too.\n- System Monitor is in Settings > About on Windows, macOS and Linux.\n- CBR and CB7 comics open on Windows.\n- On Automatic, macOS uses the same look as Windows and Linux. Interface\n  Style > Apple still gives the Mac look.\n- xdknet:// links open the app on Windows and Linux, and a second launch on\n  Linux brings the running window forward instead of opening another.\n- The macOS app is not notarized yet: the first time, right-click it and\n  choose Open.\n\n## Also\n\n- The Windows installer is XDKNet's own. If an older desktop build is\n  installed, uninstall it once before installing this one.",
+  "assets": [
+    {
+      "name": "XDKNet_Linux_v3.0.3.6.AppImage",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.6/XDKNet_Linux_v3.0.3.6.AppImage",
+      "size": 181271032,
+      "sha256": "f80d0f130753fb31be110bcf8cf25822b69226bc321b058cf08a852ceea4ff5c"
+    },
+    {
+      "name": "XDKNet_Linux_v3.0.3.6.deb",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.6/XDKNet_Linux_v3.0.3.6.deb",
+      "size": 157089822,
+      "sha256": "690ba9c07342862ce070458fb62c0e32d4f6f4d3dc37330913cbe09c52377dcc"
+    },
+    {
+      "name": "XDKNet_Linux_v3.0.3.6.rpm",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.6/XDKNet_Linux_v3.0.3.6.rpm",
+      "size": 52241745,
+      "sha256": "87ea80ceb93d3e72b8166c631aeca04c550dafac7439a44ea8043381f38a9c94"
+    },
+    {
+      "name": "XDKNet_Linux_v3.0.3.6.flatpak",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.6/XDKNet_Linux_v3.0.3.6.flatpak",
+      "size": 142796064,
+      "sha256": "210cf8971ebe587f51b871ad0d06b089c25bf3a15e2a3d8c9c4f69f9aab83be7"
+    },
+    {
+      "name": "XDKNet_Linux_v3.0.3.6.snap",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.6/XDKNet_Linux_v3.0.3.6.snap",
+      "size": 251236352,
+      "sha256": "60bb86202ab6b243e70da4d7ede409c525c685069e6bd9679256b087df3a4271"
+    },
+    {
+      "name": "XDKNet_Linux_v3.0.3.6.tar.gz",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.6/XDKNet_Linux_v3.0.3.6.tar.gz",
+      "size": 195908798,
+      "sha256": "bab83c742ebd177d4787ac8e50707155bb9628445b96f1df51b5bf3392b00894"
+    }
+  ]
+}

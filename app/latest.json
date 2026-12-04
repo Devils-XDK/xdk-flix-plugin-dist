@@ -1,16 +1,16 @@
 {
-  "tag_name": "v3.0.3.5",
-  "name": "XDKNet 3.0.3.5",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.3.5",
+  "tag_name": "v3.0.3.6",
+  "name": "XDKNet 3.0.3.6",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.3.6",
   "channel": "android_tv_apk",
-  "body": "XDKNet 3.0.3.5 makes the Android app usable on phones and fixes two things\non Home. Update the server plugin to 3.0.3.5 along with the app.\n\n## New\n\n- The Android app fits phones. Installed on a phone, it used to lay out\n  for a TV and shrink everything to a third of its size, the server address\n  and sign-in screens included. It now uses the phone layout on a phone and\n  keeps the TV layout on a TV, Fire TV or Shield.\n- Interface Layout, in Settings > Personalization > General Style, picks\n  the layout by hand (Automatic, TV, or Phone on a touchscreen device) for a\n  device the app reads wrong. Restart the app after changing it.\n- A device opened from the TV home screen is remembered as a TV, so a box\n  that doesn't say it is one still gets the TV layout.\n\n## Fixed\n\n- The Networks and Studios rows on Home show each network's or studio's\n  logo, not an unrelated movie's artwork or a plain name. The Genres rows\n  no longer pick up an unrelated movie's artwork either.\n- Home rows can be dragged into order with a mouse in the web app and on\n  desktop. Grab the handle at the right of a row.\n\nTVs on 2.4.10 or later offer this update on their own. On 2.4.9, use\nSettings > About > Check for updates. Anything older has to install it once\nby hand, from the Android TV APK below.",
+  "body": "XDKNet 3.0.3.6 brings the Windows, macOS and Linux apps into the same\nrelease as the Android TV app and the server plugin, under the same version,\nwith the same features. Update the server plugin to 3.0.3.6 along with the\napps.\n\n## Desktop apps\n\n- Windows (x64 and ARM64), macOS and Linux builds ship with every release\n  from now on, numbered like the TV app and the plugin, and an installed copy\n  offers each new release itself (Settings > About > Check for updates).\n  On Linux the update matches how it was installed: AppImage, deb, rpm,\n  Flatpak, Snap or tarball.\n- Skipping and scrubbing land faster on the desktop and phone player, the\n  way they do on Android TV.\n- Live TV takes the movie player's keyboard and mouse controls: Space or K to\n  pause, Shift+N and Shift+P to change channel, arrows and J/L to scrub when\n  the channel can rewind, Up and Down for volume, M to mute, F or a\n  double-click for fullscreen, and the scroll wheel as set in Playback.\n- Double-click toggles fullscreen in the movie player too.\n- System Monitor is in Settings > About on Windows, macOS and Linux.\n- CBR and CB7 comics open on Windows.\n- On Automatic, macOS uses the same look as Windows and Linux. Interface\n  Style > Apple still gives the Mac look.\n- xdknet:// links open the app on Windows and Linux, and a second launch on\n  Linux brings the running window forward instead of opening another.\n- The macOS app is not notarized yet: the first time, right-click it and\n  choose Open.\n\n## Also\n\n- The Windows installer is XDKNet's own. If an older desktop build is\n  installed, uninstall it once before installing this one.",
   "assets": [
     {
-      "name": "XDKNet_AndroidTV_v3.0.3.5.apk",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.5/XDKNet_AndroidTV_v3.0.3.5.apk",
-      "size": 101831443,
-      "sha256": "5733b3ab2662dbae9dc4408072a53b2a12cbd21d8d20941b5f0871d110b522cb"
+      "name": "XDKNet_AndroidTV_v3.0.3.6.apk",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.6/XDKNet_AndroidTV_v3.0.3.6.apk",
+      "size": 101840623,
+      "sha256": "c8dfed2c5799986e3ad897924f8891c9b02d74a35eb699f6b1aa7a818eb12e41"
     }
   ],
-  "version_code": 2000068
+  "version_code": 2000069
 }
