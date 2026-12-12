@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Devils-XDK/xdk-flix-plugin-dist/main/logo.png",
     "versions": [
       {
+        "version": "3.0.3.7",
+        "changelog": "XDKNet 3.0.3.7, released with the Android TV app: https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.3.7",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.7/XDKNet.Server-3.0.3.7.zip",
+        "checksum": "D3146CD47F904F618CA1CCFCB2776ED5",
+        "timestamp": "2026-12-12T04:57:38Z"
+      },
+      {
         "version": "3.0.3.6",
         "changelog": "XDKNet 3.0.3.6, released with the Android TV app: https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.3.6",
         "targetAbi": "12.0.0.0",
