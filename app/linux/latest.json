@@ -1,45 +1,45 @@
 {
-  "tag_name": "v3.0.3.8",
-  "name": "XDKNet 3.0.3.8",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.3.8",
+  "tag_name": "v3.0.3.9",
+  "name": "XDKNet 3.0.3.9",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.3.9",
   "channel": "linux",
-  "body": "XDKNet 3.0.3.8 brings push notifications to every server with no setup, and\na big update for iPhone and iPad. Update the server plugin to 3.0.3.8 along\nwith the apps: the push change is in both.\n\n## Push notifications\n\n- Notifications now go through XDKNet's own push service. Server owners no\n  longer need a Firebase service account: once the plugin is on 3.0.3.8,\n  push works on its own. A service account already entered in the plugin's\n  settings keeps working.\n- The apps now use XDKNet's own Firebase project. Update the app on each\n  device so it can receive notifications again.\n\n## iPhone and iPad\n\n- Audio delay in the player, up to 2 seconds either way.\n- Subtitle delay, from 2 seconds early to 5 seconds late.\n- Servers with a self-signed certificate play when you allowed self-signed\n  certificates for them, and servers that ask for a client certificate play\n  with the one you imported.\n- System Monitor in Settings.\n- Atari 2600 and 7800, Lynx, WonderSwan, Neo Geo Pocket, PC Engine, Virtual\n  Boy and DS games play in the built-in emulator.\n- \"Use embedded subtitle styles\" and \"Use embedded font sizes\" work (also on\n  Mac), and so do subtitle outline thickness and drop shadow.\n- Interface Layout in Settings: Automatic, TV or Phone.\n- Live TV works in picture in picture.\n- \"Always try direct play\" is offered. A file that still won't start offers\n  to retry with transcoding.",
+  "body": "XDKNet 3.0.3.9 fixes Seerr after a Seerr login expires and makes big server\nlogs easy to read, and the Apple TV app joins the release. Update the server\nplugin to 3.0.3.9 along with the apps: the Seerr fix is in both.\n\n## Seerr\n\n- When a Seerr login expires, the app signs in again by itself and carries\n  on, instead of showing \"HTTP 403\" on Discover, streaming networks and\n  requests until you signed in by hand.\n- The server plugin now notices an expired Seerr login and says so, rather\n  than passing on Seerr's \"forbidden\" answer for every page.\n\n## Server logs\n\n- Big log files in Server Administration scroll smoothly instead of freezing\n  the app, notably on Windows.\n- New \"Jump to top\" and \"Jump to bottom\" buttons, so you can reach the end of\n  a log in every app: Windows, Mac, Linux, web, Android TV, iPhone and iPad.\n- Searching a log keeps each line's original line number.\n\n## Apple TV\n\n- XDKNet for Apple TV is on TestFlight, with the same version as every other\n  app. Join the public TestFlight beta on an iPhone or iPad, then open\n  TestFlight on the Apple TV, signed in with the same Apple Account.\n\n## Also\n\n- Settings > About credits Moonfin, the app XDKNet is built on.\n- Settings > About links to the privacy policy.\n- iPhone, iPad and Apple TV builds go to public TestFlight testers on their own\n  with each release.",
   "assets": [
     {
-      "name": "XDKNet_Linux_v3.0.3.8.AppImage",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.8/XDKNet_Linux_v3.0.3.8.AppImage",
-      "size": 181246456,
-      "sha256": "7936b5e5a733401e24ed08e55c641d71d14ae08cecc7729c3cfdf05585b51fc6"
+      "name": "XDKNet_Linux_v3.0.3.9.AppImage",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.AppImage",
+      "size": 181254648,
+      "sha256": "f603401855b53f60f7b03f2afe379804085a29955c7a85636ae35b5264358f49"
     },
     {
-      "name": "XDKNet_Linux_v3.0.3.8.deb",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.8/XDKNet_Linux_v3.0.3.8.deb",
-      "size": 157215216,
-      "sha256": "c65a68307f4eb9cd9e7017b61f5aa075e74f1c6ea607075a4389fb91d1365c4c"
+      "name": "XDKNet_Linux_v3.0.3.9.deb",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.deb",
+      "size": 157066424,
+      "sha256": "3165fad1e9b8bbe7060f2e9d7f7777e85dc3e9e9431aac4fd3668f9e92c4e7f9"
     },
     {
-      "name": "XDKNet_Linux_v3.0.3.8.rpm",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.8/XDKNet_Linux_v3.0.3.8.rpm",
-      "size": 52245091,
-      "sha256": "8e67fb39211382aae5db331555486c997bbb178d176721db26545c83e3c29ad9"
+      "name": "XDKNet_Linux_v3.0.3.9.rpm",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.rpm",
+      "size": 52242803,
+      "sha256": "4294d875d5d5365a1e15a358297049ffd1b4d4f8dce155bbfbb90eb0505fa96b"
     },
     {
-      "name": "XDKNet_Linux_v3.0.3.8.flatpak",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.8/XDKNet_Linux_v3.0.3.8.flatpak",
-      "size": 142781264,
-      "sha256": "18c93544b03f3231a11edbf4530332299d5a792742a69bc680ebd0c16a49b2cf"
+      "name": "XDKNet_Linux_v3.0.3.9.flatpak",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.flatpak",
+      "size": 142804800,
+      "sha256": "4112ddda1eb73b3107b73758fb93b50e599d31413d0d3cd4ca8c405c2c97f924"
     },
     {
-      "name": "XDKNet_Linux_v3.0.3.8.snap",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.8/XDKNet_Linux_v3.0.3.8.snap",
-      "size": 246685696,
-      "sha256": "aa625a4386e1867d382e71be9116c2e33439eb70174453769e03469786c8201c"
+      "name": "XDKNet_Linux_v3.0.3.9.snap",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.snap",
+      "size": 246693888,
+      "sha256": "cf15dc6811f97762e3d6b5679e1ab1a53377578c5915c4e7f844ec8f0494534a"
     },
     {
-      "name": "XDKNet_Linux_v3.0.3.8.tar.gz",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.8/XDKNet_Linux_v3.0.3.8.tar.gz",
-      "size": 195913428,
-      "sha256": "1722a71f6c5e766c4868f560937326d3cdc64d049e4904304840295b07fbd959"
+      "name": "XDKNet_Linux_v3.0.3.9.tar.gz",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.tar.gz",
+      "size": 195899896,
+      "sha256": "e023e169dccc0b1af3b3b7661dfa881eed1586367bbc601dcdd89bf136954bd8"
     }
   ]
 }

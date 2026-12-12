@@ -1,15 +1,15 @@
 {
-  "tag_name": "v3.0.3.8",
-  "name": "XDKNet 3.0.3.8",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.3.8",
+  "tag_name": "v3.0.3.9",
+  "name": "XDKNet 3.0.3.9",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.3.9",
   "channel": "macos_dmg",
-  "body": "XDKNet 3.0.3.8 brings push notifications to every server with no setup, and\na big update for iPhone and iPad. Update the server plugin to 3.0.3.8 along\nwith the apps: the push change is in both.\n\n## Push notifications\n\n- Notifications now go through XDKNet's own push service. Server owners no\n  longer need a Firebase service account: once the plugin is on 3.0.3.8,\n  push works on its own. A service account already entered in the plugin's\n  settings keeps working.\n- The apps now use XDKNet's own Firebase project. Update the app on each\n  device so it can receive notifications again.\n\n## iPhone and iPad\n\n- Audio delay in the player, up to 2 seconds either way.\n- Subtitle delay, from 2 seconds early to 5 seconds late.\n- Servers with a self-signed certificate play when you allowed self-signed\n  certificates for them, and servers that ask for a client certificate play\n  with the one you imported.\n- System Monitor in Settings.\n- Atari 2600 and 7800, Lynx, WonderSwan, Neo Geo Pocket, PC Engine, Virtual\n  Boy and DS games play in the built-in emulator.\n- \"Use embedded subtitle styles\" and \"Use embedded font sizes\" work (also on\n  Mac), and so do subtitle outline thickness and drop shadow.\n- Interface Layout in Settings: Automatic, TV or Phone.\n- Live TV works in picture in picture.\n- \"Always try direct play\" is offered. A file that still won't start offers\n  to retry with transcoding.",
+  "body": "XDKNet 3.0.3.9 fixes Seerr after a Seerr login expires and makes big server\nlogs easy to read, and the Apple TV app joins the release. Update the server\nplugin to 3.0.3.9 along with the apps: the Seerr fix is in both.\n\n## Seerr\n\n- When a Seerr login expires, the app signs in again by itself and carries\n  on, instead of showing \"HTTP 403\" on Discover, streaming networks and\n  requests until you signed in by hand.\n- The server plugin now notices an expired Seerr login and says so, rather\n  than passing on Seerr's \"forbidden\" answer for every page.\n\n## Server logs\n\n- Big log files in Server Administration scroll smoothly instead of freezing\n  the app, notably on Windows.\n- New \"Jump to top\" and \"Jump to bottom\" buttons, so you can reach the end of\n  a log in every app: Windows, Mac, Linux, web, Android TV, iPhone and iPad.\n- Searching a log keeps each line's original line number.\n\n## Apple TV\n\n- XDKNet for Apple TV is on TestFlight, with the same version as every other\n  app. Join the public TestFlight beta on an iPhone or iPad, then open\n  TestFlight on the Apple TV, signed in with the same Apple Account.\n\n## Also\n\n- Settings > About credits Moonfin, the app XDKNet is built on.\n- Settings > About links to the privacy policy.\n- iPhone, iPad and Apple TV builds go to public TestFlight testers on their own\n  with each release.",
   "assets": [
     {
-      "name": "XDKNet_macOS_v3.0.3.8.dmg",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.8/XDKNet_macOS_v3.0.3.8.dmg",
-      "size": 179476305,
-      "sha256": "ba79fe4a1bff17db504c11071f00f995fd7d8bc9c1c9f086c2a96302fd3de598"
+      "name": "XDKNet_macOS_v3.0.3.9.dmg",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_macOS_v3.0.3.9.dmg",
+      "size": 179402468,
+      "sha256": "d8510ca4f9fe806e46e6598a88bd4f18386b31449ba80205a0815265c0b73308"
     }
   ]
 }
