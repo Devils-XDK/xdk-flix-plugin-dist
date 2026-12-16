@@ -1,16 +1,16 @@
 {
-  "tag_name": "v3.0.4.0",
-  "name": "Prismfin 3.0.4.0",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.4.0",
+  "tag_name": "v3.0.4.1",
+  "name": "Prismfin 3.0.4.1",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.4.1",
   "channel": "android_tv_apk",
-  "body": "XDKNet is now Prismfin. 3.0.4.0 brings the new name and a new look on every\napp: Android TV, Windows, Mac, Linux, web, iPhone, iPad and Apple TV. Update\nthe server plugin to 3.0.4.0 along with the apps.\n\n## New name\n\n- The app is called Prismfin everywhere: on the home screen, in the app list,\n  in window titles, in the settings and on the server.\n- Your servers, sign-ins and settings carry over. Nothing needs setting up\n  again.\n- The server plugin is listed as Prismfin in the server's plugin list and\n  dashboard menu. Its settings carry over too.\n\n## New icons\n\n- A new Prismfin icon, a glass fin with light passing through it, on every\n  platform.\n- On Android 13 and later, the icon follows your themed-icon colors when\n  themed icons are turned on.\n- Apple TV has a new layered icon that tilts with the remote, and a new Top\n  Shelf banner.\n- The new Prismfin logo shows on the sign-in, server and About screens and on\n  the screensaver.\n\n## After updating\n\n- Mac: the app installs as Prismfin. Delete the old XDKNet app from\n  Applications.\n- Windows: the Start menu and desktop shortcuts are renamed to Prismfin by the\n  installer.",
+  "body": "3.0.4.1 fixes the server plugin after the update to Prismfin. Update the server\nplugin to 3.0.4.1 along with the apps.\n\n## Server plugin\n\n- On some servers the update to Prismfin left the old XDKNet copy of the plugin\n  installed beside the new one. With both loaded, the plugin's settings page\n  showed \"The settings couldn't be loaded (HTTP 500)\", the Prismfin web app\n  would not open and the plugin stayed on \"Restart\". The plugin now removes\n  the old copy itself: restart the server once after updating to finish it.\n  Until that restart, everything is answered by the new copy.\n- Users' settings, pins, bookmarks, notifications and other saved data are\n  kept. They were never stored in the old copy's folder.",
   "assets": [
     {
-      "name": "XDKNet_AndroidTV_v3.0.4.0.apk",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_AndroidTV_v3.0.4.0.apk",
-      "size": 101069653,
-      "sha256": "4a0312c5e046106d138f4b8b6d63b2b15624bbfae1b946b66241e89e0b117302"
+      "name": "XDKNet_AndroidTV_v3.0.4.1.apk",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.1/XDKNet_AndroidTV_v3.0.4.1.apk",
+      "size": 101069657,
+      "sha256": "c30f9b3b7a8a4216e7b11ac64322faa194b78ebe85564a13884d8acf9b17f24c"
     }
   ],
-  "version_code": 2000073
+  "version_code": 2000074
 }

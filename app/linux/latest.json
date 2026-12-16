@@ -1,45 +1,45 @@
 {
-  "tag_name": "v3.0.4.0",
-  "name": "Prismfin 3.0.4.0",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.4.0",
+  "tag_name": "v3.0.4.1",
+  "name": "Prismfin 3.0.4.1",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.4.1",
   "channel": "linux",
-  "body": "XDKNet is now Prismfin. 3.0.4.0 brings the new name and a new look on every\napp: Android TV, Windows, Mac, Linux, web, iPhone, iPad and Apple TV. Update\nthe server plugin to 3.0.4.0 along with the apps.\n\n## New name\n\n- The app is called Prismfin everywhere: on the home screen, in the app list,\n  in window titles, in the settings and on the server.\n- Your servers, sign-ins and settings carry over. Nothing needs setting up\n  again.\n- The server plugin is listed as Prismfin in the server's plugin list and\n  dashboard menu. Its settings carry over too.\n\n## New icons\n\n- A new Prismfin icon, a glass fin with light passing through it, on every\n  platform.\n- On Android 13 and later, the icon follows your themed-icon colors when\n  themed icons are turned on.\n- Apple TV has a new layered icon that tilts with the remote, and a new Top\n  Shelf banner.\n- The new Prismfin logo shows on the sign-in, server and About screens and on\n  the screensaver.\n\n## After updating\n\n- Mac: the app installs as Prismfin. Delete the old XDKNet app from\n  Applications.\n- Windows: the Start menu and desktop shortcuts are renamed to Prismfin by the\n  installer.",
+  "body": "3.0.4.1 fixes the server plugin after the update to Prismfin. Update the server\nplugin to 3.0.4.1 along with the apps.\n\n## Server plugin\n\n- On some servers the update to Prismfin left the old XDKNet copy of the plugin\n  installed beside the new one. With both loaded, the plugin's settings page\n  showed \"The settings couldn't be loaded (HTTP 500)\", the Prismfin web app\n  would not open and the plugin stayed on \"Restart\". The plugin now removes\n  the old copy itself: restart the server once after updating to finish it.\n  Until that restart, everything is answered by the new copy.\n- Users' settings, pins, bookmarks, notifications and other saved data are\n  kept. They were never stored in the old copy's folder.",
   "assets": [
     {
-      "name": "XDKNet_Linux_v3.0.4.0.AppImage",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.AppImage",
-      "size": 180345336,
-      "sha256": "518baa1d3c9eb10193fba4c621084af3acb2c78d4269587e36a08795c1dac990"
+      "name": "XDKNet_Linux_v3.0.4.1.AppImage",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.1/XDKNet_Linux_v3.0.4.1.AppImage",
+      "size": 180349432,
+      "sha256": "c4ebe3007619cda040a8040d61ae413f0f0e524c9803b907286490149a21728c"
     },
     {
-      "name": "XDKNet_Linux_v3.0.4.0.deb",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.deb",
-      "size": 156111776,
-      "sha256": "d6d2379d531380a1b0bbe71d2215f0f66188f722a5523635dc943edc99c38b5e"
+      "name": "XDKNet_Linux_v3.0.4.1.deb",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.1/XDKNet_Linux_v3.0.4.1.deb",
+      "size": 156098260,
+      "sha256": "992ca085e4600ce16014db98b17a701c19bfac425f13f392c3fc886861e22de6"
     },
     {
-      "name": "XDKNet_Linux_v3.0.4.0.rpm",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.rpm",
-      "size": 51106135,
-      "sha256": "a0b7428379c2f2542652abe040674c226a4db0301b78dc40039c7ff002ff724a"
+      "name": "XDKNet_Linux_v3.0.4.1.rpm",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.1/XDKNet_Linux_v3.0.4.1.rpm",
+      "size": 51106685,
+      "sha256": "73ec8d2208254c94b38a4dac229f3dcc771b114a8c0cf4d3dd3957403e331ca4"
     },
     {
-      "name": "XDKNet_Linux_v3.0.4.0.flatpak",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.flatpak",
-      "size": 141901872,
-      "sha256": "8fac176e29767bc27fb971b56c5e6b3510499a48aca16b6bc086e2b33703c00b"
+      "name": "XDKNet_Linux_v3.0.4.1.flatpak",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.1/XDKNet_Linux_v3.0.4.1.flatpak",
+      "size": 141860456,
+      "sha256": "2829dc635f0772218859e089e0ed7393c5f38cd7f4f614fffb3748e5113f4142"
     },
     {
-      "name": "XDKNet_Linux_v3.0.4.0.snap",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.snap",
+      "name": "XDKNet_Linux_v3.0.4.1.snap",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.1/XDKNet_Linux_v3.0.4.1.snap",
       "size": 245800960,
-      "sha256": "f2b536d7a7e2574bcc481445a3a85db4e68f60af605576c6c91be2371e44ebc3"
+      "sha256": "733964c5fc2e530e1408133d296e43967814c4763e89ebf690f95e7723947fdc"
     },
     {
-      "name": "XDKNet_Linux_v3.0.4.0.tar.gz",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.tar.gz",
-      "size": 194775591,
-      "sha256": "ade88c2884993552831ce499d4b26fa873a61e3a35f7da870fd833b19ee9575a"
+      "name": "XDKNet_Linux_v3.0.4.1.tar.gz",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.1/XDKNet_Linux_v3.0.4.1.tar.gz",
+      "size": 194774218,
+      "sha256": "4a29dd6118bf6a2896c33cef503356a36bae0cbbd30d359780c64163832e17df"
     }
   ]
 }
