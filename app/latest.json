@@ -1,16 +1,16 @@
 {
-  "tag_name": "v3.0.4.1",
-  "name": "Prismfin 3.0.4.1",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.4.1",
+  "tag_name": "v3.1.0.0",
+  "name": "Prismfin 3.1.0.0",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.0",
   "channel": "android_tv_apk",
-  "body": "3.0.4.1 fixes the server plugin after the update to Prismfin. Update the server\nplugin to 3.0.4.1 along with the apps.\n\n## Server plugin\n\n- On some servers the update to Prismfin left the old XDKNet copy of the plugin\n  installed beside the new one. With both loaded, the plugin's settings page\n  showed \"The settings couldn't be loaded (HTTP 500)\", the Prismfin web app\n  would not open and the plugin stayed on \"Restart\". The plugin now removes\n  the old copy itself: restart the server once after updating to finish it.\n  Until that restart, everything is answered by the new copy.\n- Users' settings, pins, bookmarks, notifications and other saved data are\n  kept. They were never stored in the old copy's folder.",
+  "body": "3.1.0.0 is a small update that starts the 3.1 series of Prismfin on every\nplatform.\n\n- Prismfin has its own website now. The privacy policy under Settings > About\n  opens https://prismfinapp.com/privacy, and help is at\n  https://prismfinapp.com/support.\n- The server plugin keeps the settings safety added in 3.0.4.1: it saves its\n  settings in one step, restores the newest good copy if the settings file is\n  ever unreadable, keeps a dated copy of the settings for each of the last\n  seven days, and takes a snapshot of the settings and users' data before\n  every update.",
   "assets": [
     {
-      "name": "XDKNet_AndroidTV_v3.0.4.1.apk",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.1/XDKNet_AndroidTV_v3.0.4.1.apk",
-      "size": 101069657,
-      "sha256": "c30f9b3b7a8a4216e7b11ac64322faa194b78ebe85564a13884d8acf9b17f24c"
+      "name": "XDKNet_AndroidTV_v3.1.0.0.apk",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.0/XDKNet_AndroidTV_v3.1.0.0.apk",
+      "size": 101069717,
+      "sha256": "c0ebabd954bf07b1438f00389f979f076ce4f2c881cf8591680148273b8e84e5"
     }
   ],
-  "version_code": 2000074
+  "version_code": 2000075
 }
