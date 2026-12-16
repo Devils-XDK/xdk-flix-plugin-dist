@@ -1,45 +1,45 @@
 {
-  "tag_name": "v3.0.3.9",
-  "name": "XDKNet 3.0.3.9",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.3.9",
+  "tag_name": "v3.0.4.0",
+  "name": "Prismfin 3.0.4.0",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.4.0",
   "channel": "linux",
-  "body": "XDKNet 3.0.3.9 fixes Seerr after a Seerr login expires and makes big server\nlogs easy to read, and the Apple TV app joins the release. Update the server\nplugin to 3.0.3.9 along with the apps: the Seerr fix is in both.\n\n## Seerr\n\n- When a Seerr login expires, the app signs in again by itself and carries\n  on, instead of showing \"HTTP 403\" on Discover, streaming networks and\n  requests until you signed in by hand.\n- The server plugin now notices an expired Seerr login and says so, rather\n  than passing on Seerr's \"forbidden\" answer for every page.\n\n## Server logs\n\n- Big log files in Server Administration scroll smoothly instead of freezing\n  the app, notably on Windows.\n- New \"Jump to top\" and \"Jump to bottom\" buttons, so you can reach the end of\n  a log in every app: Windows, Mac, Linux, web, Android TV, iPhone and iPad.\n- Searching a log keeps each line's original line number.\n\n## Apple TV\n\n- XDKNet for Apple TV is on TestFlight, with the same version as every other\n  app. Join the public TestFlight beta on an iPhone or iPad, then open\n  TestFlight on the Apple TV, signed in with the same Apple Account.\n\n## Also\n\n- Settings > About credits Moonfin, the app XDKNet is built on.\n- Settings > About links to the privacy policy.\n- iPhone, iPad and Apple TV builds go to public TestFlight testers on their own\n  with each release.",
+  "body": "XDKNet is now Prismfin. 3.0.4.0 brings the new name and a new look on every\napp: Android TV, Windows, Mac, Linux, web, iPhone, iPad and Apple TV. Update\nthe server plugin to 3.0.4.0 along with the apps.\n\n## New name\n\n- The app is called Prismfin everywhere: on the home screen, in the app list,\n  in window titles, in the settings and on the server.\n- Your servers, sign-ins and settings carry over. Nothing needs setting up\n  again.\n- The server plugin is listed as Prismfin in the server's plugin list and\n  dashboard menu. Its settings carry over too.\n\n## New icons\n\n- A new Prismfin icon, a glass fin with light passing through it, on every\n  platform.\n- On Android 13 and later, the icon follows your themed-icon colors when\n  themed icons are turned on.\n- Apple TV has a new layered icon that tilts with the remote, and a new Top\n  Shelf banner.\n- The new Prismfin logo shows on the sign-in, server and About screens and on\n  the screensaver.\n\n## After updating\n\n- Mac: the app installs as Prismfin. Delete the old XDKNet app from\n  Applications.\n- Windows: the Start menu and desktop shortcuts are renamed to Prismfin by the\n  installer.",
   "assets": [
     {
-      "name": "XDKNet_Linux_v3.0.3.9.AppImage",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.AppImage",
-      "size": 181254648,
-      "sha256": "f603401855b53f60f7b03f2afe379804085a29955c7a85636ae35b5264358f49"
+      "name": "XDKNet_Linux_v3.0.4.0.AppImage",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.AppImage",
+      "size": 180345336,
+      "sha256": "518baa1d3c9eb10193fba4c621084af3acb2c78d4269587e36a08795c1dac990"
     },
     {
-      "name": "XDKNet_Linux_v3.0.3.9.deb",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.deb",
-      "size": 157066424,
-      "sha256": "3165fad1e9b8bbe7060f2e9d7f7777e85dc3e9e9431aac4fd3668f9e92c4e7f9"
+      "name": "XDKNet_Linux_v3.0.4.0.deb",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.deb",
+      "size": 156111776,
+      "sha256": "d6d2379d531380a1b0bbe71d2215f0f66188f722a5523635dc943edc99c38b5e"
     },
     {
-      "name": "XDKNet_Linux_v3.0.3.9.rpm",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.rpm",
-      "size": 52242803,
-      "sha256": "4294d875d5d5365a1e15a358297049ffd1b4d4f8dce155bbfbb90eb0505fa96b"
+      "name": "XDKNet_Linux_v3.0.4.0.rpm",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.rpm",
+      "size": 51106135,
+      "sha256": "a0b7428379c2f2542652abe040674c226a4db0301b78dc40039c7ff002ff724a"
     },
     {
-      "name": "XDKNet_Linux_v3.0.3.9.flatpak",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.flatpak",
-      "size": 142804800,
-      "sha256": "4112ddda1eb73b3107b73758fb93b50e599d31413d0d3cd4ca8c405c2c97f924"
+      "name": "XDKNet_Linux_v3.0.4.0.flatpak",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.flatpak",
+      "size": 141901872,
+      "sha256": "8fac176e29767bc27fb971b56c5e6b3510499a48aca16b6bc086e2b33703c00b"
     },
     {
-      "name": "XDKNet_Linux_v3.0.3.9.snap",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.snap",
-      "size": 246693888,
-      "sha256": "cf15dc6811f97762e3d6b5679e1ab1a53377578c5915c4e7f844ec8f0494534a"
+      "name": "XDKNet_Linux_v3.0.4.0.snap",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.snap",
+      "size": 245800960,
+      "sha256": "f2b536d7a7e2574bcc481445a3a85db4e68f60af605576c6c91be2371e44ebc3"
     },
     {
-      "name": "XDKNet_Linux_v3.0.3.9.tar.gz",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_Linux_v3.0.3.9.tar.gz",
-      "size": 195899896,
-      "sha256": "e023e169dccc0b1af3b3b7661dfa881eed1586367bbc601dcdd89bf136954bd8"
+      "name": "XDKNet_Linux_v3.0.4.0.tar.gz",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_Linux_v3.0.4.0.tar.gz",
+      "size": 194775591,
+      "sha256": "ade88c2884993552831ce499d4b26fa873a61e3a35f7da870fd833b19ee9575a"
     }
   ]
 }

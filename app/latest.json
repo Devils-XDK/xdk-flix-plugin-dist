@@ -1,16 +1,16 @@
 {
-  "tag_name": "v3.0.3.9",
-  "name": "XDKNet 3.0.3.9",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.3.9",
+  "tag_name": "v3.0.4.0",
+  "name": "Prismfin 3.0.4.0",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.0.4.0",
   "channel": "android_tv_apk",
-  "body": "XDKNet 3.0.3.9 fixes Seerr after a Seerr login expires and makes big server\nlogs easy to read, and the Apple TV app joins the release. Update the server\nplugin to 3.0.3.9 along with the apps: the Seerr fix is in both.\n\n## Seerr\n\n- When a Seerr login expires, the app signs in again by itself and carries\n  on, instead of showing \"HTTP 403\" on Discover, streaming networks and\n  requests until you signed in by hand.\n- The server plugin now notices an expired Seerr login and says so, rather\n  than passing on Seerr's \"forbidden\" answer for every page.\n\n## Server logs\n\n- Big log files in Server Administration scroll smoothly instead of freezing\n  the app, notably on Windows.\n- New \"Jump to top\" and \"Jump to bottom\" buttons, so you can reach the end of\n  a log in every app: Windows, Mac, Linux, web, Android TV, iPhone and iPad.\n- Searching a log keeps each line's original line number.\n\n## Apple TV\n\n- XDKNet for Apple TV is on TestFlight, with the same version as every other\n  app. Join the public TestFlight beta on an iPhone or iPad, then open\n  TestFlight on the Apple TV, signed in with the same Apple Account.\n\n## Also\n\n- Settings > About credits Moonfin, the app XDKNet is built on.\n- Settings > About links to the privacy policy.\n- iPhone, iPad and Apple TV builds go to public TestFlight testers on their own\n  with each release.",
+  "body": "XDKNet is now Prismfin. 3.0.4.0 brings the new name and a new look on every\napp: Android TV, Windows, Mac, Linux, web, iPhone, iPad and Apple TV. Update\nthe server plugin to 3.0.4.0 along with the apps.\n\n## New name\n\n- The app is called Prismfin everywhere: on the home screen, in the app list,\n  in window titles, in the settings and on the server.\n- Your servers, sign-ins and settings carry over. Nothing needs setting up\n  again.\n- The server plugin is listed as Prismfin in the server's plugin list and\n  dashboard menu. Its settings carry over too.\n\n## New icons\n\n- A new Prismfin icon, a glass fin with light passing through it, on every\n  platform.\n- On Android 13 and later, the icon follows your themed-icon colors when\n  themed icons are turned on.\n- Apple TV has a new layered icon that tilts with the remote, and a new Top\n  Shelf banner.\n- The new Prismfin logo shows on the sign-in, server and About screens and on\n  the screensaver.\n\n## After updating\n\n- Mac: the app installs as Prismfin. Delete the old XDKNet app from\n  Applications.\n- Windows: the Start menu and desktop shortcuts are renamed to Prismfin by the\n  installer.",
   "assets": [
     {
-      "name": "XDKNet_AndroidTV_v3.0.3.9.apk",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.3.9/XDKNet_AndroidTV_v3.0.3.9.apk",
-      "size": 101869311,
-      "sha256": "e1034ac4856160671dd01908742724c4f2e34817dadc50a515ef872a13d8772c"
+      "name": "XDKNet_AndroidTV_v3.0.4.0.apk",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.0.4.0/XDKNet_AndroidTV_v3.0.4.0.apk",
+      "size": 101069653,
+      "sha256": "4a0312c5e046106d138f4b8b6d63b2b15624bbfae1b946b66241e89e0b117302"
     }
   ],
-  "version_code": 2000072
+  "version_code": 2000073
 }
