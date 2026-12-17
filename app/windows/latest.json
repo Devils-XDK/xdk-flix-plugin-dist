@@ -1,21 +1,21 @@
 {
-  "tag_name": "v3.1.0.0",
-  "name": "Prismfin 3.1.0.0",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.0",
+  "tag_name": "v3.1.0.1",
+  "name": "Prismfin 3.1.0.1",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.1",
   "channel": "windows",
-  "body": "3.1.0.0 is a small update that starts the 3.1 series of Prismfin on every\nplatform.\n\n- Prismfin has its own website now. The privacy policy under Settings > About\n  opens https://prismfinapp.com/privacy, and help is at\n  https://prismfinapp.com/support.\n- The server plugin keeps the settings safety added in 3.0.4.1: it saves its\n  settings in one step, restores the newest good copy if the settings file is\n  ever unreadable, keeps a dated copy of the settings for each of the last\n  seven days, and takes a snapshot of the settings and users' data before\n  every update.",
+  "body": "3.1.0.1 adds activity alerts for administrators and fixes the live map.\n\n## For administrators\n\n- New alerts about what people do on your server, under Settings >\n  Notifications > User activity: someone starts watching (who, what, on which\n  device, whether it is transcoding, and where from when viewer locations are\n  on), someone stops watching (and how far they got), someone signs in, and\n  failed sign-ins and locked accounts. They are off until you turn them on,\n  and you are never told about your own activity.\n- The live map of where people are watching showed \"API key required\" over\n  the map. Its map provider started asking for a key; every map style now\n  comes from OpenStreetMap, which needs none.\n\nUpdate the server plugin to 3.1.0.1 along with the apps.",
   "assets": [
     {
-      "name": "XDKNet_WindowsARM64_v3.1.0.0.exe",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.0/XDKNet_WindowsARM64_v3.1.0.0.exe",
-      "size": 75875547,
-      "sha256": "31ad9bb3947d67e3c6ec48dc1d34d45c8ec44ff3ffa0d2dab0d00290eb159f29"
+      "name": "XDKNet_WindowsARM64_v3.1.0.1.exe",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.1/XDKNet_WindowsARM64_v3.1.0.1.exe",
+      "size": 75887800,
+      "sha256": "cf296f28671823d9e3144713913836eae80bebb8822f952d073ee3b51a28ce52"
     },
     {
-      "name": "XDKNet_Windows_v3.1.0.0.exe",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.0/XDKNet_Windows_v3.1.0.0.exe",
-      "size": 85451157,
-      "sha256": "7287d246572f65e449f7b26607174b96ac73ae71a7a481bc5527c8c4aadb92c6"
+      "name": "XDKNet_Windows_v3.1.0.1.exe",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.1/XDKNet_Windows_v3.1.0.1.exe",
+      "size": 79907081,
+      "sha256": "c97683a62ed9fe3014d34b2492a0b69714c61a956b150c58f404a16fe9b06237"
     }
   ]
 }
