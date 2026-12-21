@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Devils-XDK/xdk-flix-plugin-dist/main/logo.png",
     "versions": [
       {
+        "version": "3.1.0.2",
+        "changelog": "Prismfin 3.1.0.2, released with the Android TV app: https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.2",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.2/XDKNet.Server-3.1.0.2.zip",
+        "checksum": "A6D23D54CD263017FDD9CC1EF208288D",
+        "timestamp": "2026-12-21T20:32:14Z"
+      },
+      {
         "version": "3.1.0.1",
         "changelog": "Prismfin 3.1.0.1, released with the Android TV app: https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.1",
         "targetAbi": "12.0.0.0",
