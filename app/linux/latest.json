@@ -1,45 +1,45 @@
 {
-  "tag_name": "v3.1.0.2",
-  "name": "Prismfin 3.1.0.2",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.2",
+  "tag_name": "v3.1.0.3",
+  "name": "Prismfin 3.1.0.3",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.3",
   "channel": "linux",
-  "body": "3.1.0.2 is a big update for every platform: new navigation looks, a new Kids\nMode, a better book and comic reader, Home Screen widgets on iPhone, many new\nplayback settings, and faster Home and Settings screens on TVs.\n\n## New\n\n- Navigation: two new top bars (Tabline and Atlas) and two new sidebars (Reel\n  and Mosaic), under Settings > Personalization > Navigation. The setup\n  wizard asks which you like.\n- Surprise me: answer a few quick questions and it picks something to watch.\n- Kids Mode: a night-sky home with My Shows, My Movies and My Games, show and\n  movie pages made for children, an ABC letter pad to find a title, and a\n  player with big buttons, a star for a progress bar, words on screen and a\n  language switch. The Time's up screen is friendlier.\n- Books and comics: search inside EPUB and PDF books, footnote popups, two\n  pages side by side on wide screens, a Book font that keeps a book's own\n  typography, and Literata for Serif. PDFs open in the full-screen reader with\n  a page mode and a password prompt. Comics read ComicInfo (manga reads right\n  to left), show two-page spreads, fit to page, width or height, zoom with the\n  TV remote, and offer the next issue when you finish one.\n- iPhone and iPad: Continue Watching widgets for the Home Screen and Lock\n  Screen.\n- App icons: pick one of 12 Prismfin icons on iPhone, iPad, Apple TV and\n  Android, under Settings > Personalization > General Style.\n- CarPlay and Android Auto: new Listen Now, Library, artist and audiobook\n  pages, and a Downloads tab.\n- Details pages: shuffle the backdrops, show the full release date, show the\n  original title, choose whole, half or quarter rating steps, hide the\n  description per kind of title, see each version's runtime and size, switch a\n  merged title to another server's copy, Go to Season, and Guest Appearances\n  and Music Videos tabs on a person's page. Multi-episode files show their\n  whole range (S1:E3-4).\n- Media bar: a Sort Order setting, Followed Series First, movies inside\n  collections, sharper backdrops on computers, and its last slides show at\n  once when the app starts.\n- Player: Quick Subtitle Toggle, subtitles after a short rewind, a queue for\n  playlists, a playback stats overlay (Android, iPhone, iPad and Mac), a\n  saved audio delay for lip sync, Buffer Ahead, an Original Language audio\n  choice, and Swipe to Seek on phones.\n- Live TV: Watch from the start on a program that is being recorded, and an\n  in-progress recording can be seeked. People who can't manage recordings no\n  longer see Record buttons. Long channel lineups load much faster.\n- Sound and picture: Night Mode on Windows, Linux and in the browser, a\n  TrueHD-only passthrough output, and Dolby Vision profile 7 on Android TV\n  boxes. On iPhone, iPad, Mac and Apple TV: upscaling, HDR tone mapping, a\n  loudness target, binaural audio for headphones, ReplayGain, an Atmos speaker\n  layout, and direct play for AVI and XviD files.\n- Apple TV: the iPhone remote and Siri can switch subtitles, Now Playing shows\n  the episode's picture, and Menu on a top screen goes to the Home screen.\n- iPhone Duo: the app fills the inner screen and the player turns with it.\n- Samsung TV: a Samsung build now comes with every release.\n- Accounts: merged libraries use your own account on your other servers,\n  profile pictures update everywhere, and Who's watching shows them.\n\n## Fixed\n\n- Moving between Home rows on a TV is smoother, posters are sharp on 4K TVs,\n  and Settings opens and moves faster on TVs.\n- The app opens offline within seconds when the server can't be reached, and\n  a server on your network stays reachable when only the internet is down.\n- Android TV: the Enter key on Fire TV remotes works as OK, and a game pad's\n  d-pad moves around the menus.\n- Windows closes cleanly instead of crashing on exit.\n- A transcoded download that stops early is no longer saved as complete.\n- Many smaller fixes across Home, Search, Seerr, downloads and the player.\n\n## Requirements\n\niPhone and iPad now need iOS 18, Apple TV needs tvOS 18, and a Mac needs\nmacOS 15.\n\nUpdate the server plugin to 3.1.0.2 along with the apps.",
+  "body": "3.1.0.3 brings a new Marquee details page, a look of your own for each Home\nrow, Live TV inside the Apple TV player, transcoded downloads that pick up\nwhere they stopped, HDR video on Windows, and a fix for the iPhone Duo.\n\n## New\n\n- Details pages: Marquee, a new style with series thumbnails, season posters\n  and an episode's whole season around it. The setup wizard now offers all\n  ten details styles.\n- Home: each row can have its own look, set in that row's settings, and\n  Seerr's Discover rows can sit on Home with your libraries. On a TV, rows\n  glide while you hold a direction.\n- Downloads: transcoded downloads now arrive in pieces, so a stopped download\n  carries on where it left off, even after the app or the server's transcode\n  restarts. This works with Jellyfin and Emby, and downloads retry on their\n  own after a dropped connection.\n- Apple TV player: Live TV with rewind and Go Live, channel switching, a\n  channel list, recording and the guide; a reconnecting screen; audio and\n  subtitle delay; subtitle appearance; a second subtitle; an episode and\n  queue browser; Kids Mode; cinema-mode intro skipping; and Watch Party\n  notices.\n- Android TV: the TV switches to the video's frame rate before playback\n  starts, Live TV included, and says so while it switches. Two subtitles at\n  once, subtitles earlier than the audio, steadier frame pacing, and DTS\n  audio in Blu-ray recordings.\n- Windows and Linux: a Video Renderer setting, in Video Playback\n  Preferences. Native window plays HDR video untouched on Windows and uses\n  Wayland's own video output on Linux. The video player is updated, and big\n  windows on Linux no longer drop frames.\n- Themes: a new, richer theme format, and themes saved from the theme store\n  stay up to date.\n- iPhone: the player keeps clear of the Dynamic Island and the Duo's hinge,\n  and the lock screen's Now Playing gets skip buttons.\n- Games: analog sticks on game controllers and steadier touch sticks.\n- Kids Mode: a child can ask a grown-up, and admins choose a child's\n  grown-ups in the plugin settings. Time's up says when it opens again.\n- Live TV: Add to My Recordings, and a recording remembers who asked for it.\n- Server messages arrive as notifications, the account switcher has a\n  long-press menu, and the screensaver shows gradient backdrops and loads\n  the next picture ahead.\n\n## Fixed\n\n- iPhone Duo: the app no longer opens on a black screen when unfolded.\n- Apple TV: a remote's fast forward and rewind keys skip by your skip\n  lengths.\n- Home hides titles you've watched on another of your servers, and Back to\n  the media bar stops a card's theme music and preview.\n- Many smaller fixes across details pages, the readers, the player, Live TV\n  and downloads.\n\n## Requirements\n\nUpdate the server plugin to 3.1.0.3 along with the apps.",
   "assets": [
     {
-      "name": "XDKNet_Linux_v3.1.0.2.AppImage",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.2/XDKNet_Linux_v3.1.0.2.AppImage",
-      "size": 181529080,
-      "sha256": "8fa3c41f27d1f8f2be80b9e7cddca1d0124668e40e4e2aeb2d8e0293e9a317ed"
+      "name": "XDKNet_Linux_v3.1.0.3.AppImage",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.3/XDKNet_Linux_v3.1.0.3.AppImage",
+      "size": 182069752,
+      "sha256": "5ad5c88c03340303013a757e1ceaf83f84ca1701b0c769452abe61f6df1ff8fb"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.2.deb",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.2/XDKNet_Linux_v3.1.0.2.deb",
-      "size": 157043136,
-      "sha256": "de780c9208303a8001e6d85d692f3d588255d2e623ca69dbaaf51865f26b26d7"
+      "name": "XDKNet_Linux_v3.1.0.3.deb",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.3/XDKNet_Linux_v3.1.0.3.deb",
+      "size": 157546526,
+      "sha256": "5e9ddeaa8964e74d4a3e2e2d96fae8547f2f58eda4a2bc77741769b42b2d1195"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.2.rpm",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.2/XDKNet_Linux_v3.1.0.2.rpm",
-      "size": 52387028,
-      "sha256": "d2d691e99dda155340e7138a8cbef5f65a4d54c90bcac3e49b4a4e5c874dbc83"
+      "name": "XDKNet_Linux_v3.1.0.3.rpm",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.3/XDKNet_Linux_v3.1.0.3.rpm",
+      "size": 52978737,
+      "sha256": "9208c83747cbecf6356a8917da4f1a4cc24a4ffd04615e16e310b98a89eb075a"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.2.flatpak",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.2/XDKNet_Linux_v3.1.0.2.flatpak",
-      "size": 142735720,
-      "sha256": "aac319b1171e9dd5b492d76763eae784e4dedc088b2faa8b97531ff215d01ac9"
+      "name": "XDKNet_Linux_v3.1.0.3.flatpak",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.3/XDKNet_Linux_v3.1.0.3.flatpak",
+      "size": 142968368,
+      "sha256": "9ade5bed6da6b4b03734c48c4c5a0b915087e20cd31d19883f4d26d74e787cd7"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.2.snap",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.2/XDKNet_Linux_v3.1.0.2.snap",
-      "size": 246882304,
-      "sha256": "10e9ecf1a791111918c740e8b6b0fa24f4dd581c720d892cbdf844b9ad837288"
+      "name": "XDKNet_Linux_v3.1.0.3.snap",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.3/XDKNet_Linux_v3.1.0.3.snap",
+      "size": 248016896,
+      "sha256": "273b9f2f6df4a8acb8bc92b2b3723f140717f63c510a23b245b90d21bed4e5f6"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.2.tar.gz",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.2/XDKNet_Linux_v3.1.0.2.tar.gz",
-      "size": 196068136,
-      "sha256": "50a6ceca71ec792ed9cdf77205265671f568fb55c5abb9f926af926114eae1b9"
+      "name": "XDKNet_Linux_v3.1.0.3.tar.gz",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.3/XDKNet_Linux_v3.1.0.3.tar.gz",
+      "size": 196669613,
+      "sha256": "532f63cff1b1856a3c6430b39d97fc69e08b825d762fb3a6a01bb20a3c20a61c"
     }
   ]
 }
