@@ -1,45 +1,45 @@
 {
-  "tag_name": "v3.1.0.4",
-  "name": "Prismfin 3.1.0.4",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.4",
+  "tag_name": "v3.1.0.5",
+  "name": "Prismfin 3.1.0.5",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.5",
   "channel": "linux",
-  "body": "3.1.0.4 follows 3.1.0.3 with one change: YouTube trailers now come only from\nYouTube itself, no longer through third-party mirror services, so a trailer\nYouTube won't serve doesn't play. Here is everything new since 3.1.0.2.\n\n3.1.0.3 brought a new Marquee details page, a look of your own for each Home\nrow, Live TV inside the Apple TV player, transcoded downloads that pick up\nwhere they stopped, HDR video on Windows, and a fix for the iPhone Duo.\n\n## New\n\n- Details pages: Marquee, a new style with series thumbnails, season posters\n  and an episode's whole season around it. The setup wizard now offers all\n  ten details styles.\n- Home: each row can have its own look, set in that row's settings, and\n  Seerr's Discover rows can sit on Home with your libraries. On a TV, rows\n  glide while you hold a direction.\n- Downloads: transcoded downloads now arrive in pieces, so a stopped download\n  carries on where it left off, even after the app or the server's transcode\n  restarts. This works with Jellyfin and Emby, and downloads retry on their\n  own after a dropped connection.\n- Apple TV player: Live TV with rewind and Go Live, channel switching, a\n  channel list, recording and the guide; a reconnecting screen; audio and\n  subtitle delay; subtitle appearance; a second subtitle; an episode and\n  queue browser; Kids Mode; cinema-mode intro skipping; and Watch Party\n  notices.\n- Android TV: the TV switches to the video's frame rate before playback\n  starts, Live TV included, and says so while it switches. Two subtitles at\n  once, subtitles earlier than the audio, steadier frame pacing, and DTS\n  audio in Blu-ray recordings.\n- Windows and Linux: a Video Renderer setting, in Video Playback\n  Preferences. Native window plays HDR video untouched on Windows and uses\n  Wayland's own video output on Linux. The video player is updated, and big\n  windows on Linux no longer drop frames.\n- Themes: a new, richer theme format, and themes saved from the theme store\n  stay up to date.\n- iPhone: the player keeps clear of the Dynamic Island and the Duo's hinge,\n  and the lock screen's Now Playing gets skip buttons.\n- Games: analog sticks on game controllers and steadier touch sticks.\n- Kids Mode: a child can ask a grown-up, and admins choose a child's\n  grown-ups in the plugin settings. Time's up says when it opens again.\n- Live TV: Add to My Recordings, and a recording remembers who asked for it.\n- Server messages arrive as notifications, the account switcher has a\n  long-press menu, and the screensaver shows gradient backdrops and loads\n  the next picture ahead.\n\n## Fixed\n\n- iPhone Duo: the app no longer opens on a black screen when unfolded.\n- Apple TV: a remote's fast forward and rewind keys skip by your skip\n  lengths.\n- Home hides titles you've watched on another of your servers, and Back to\n  the media bar stops a card's theme music and preview.\n- Many smaller fixes across details pages, the readers, the player, Live TV\n  and downloads.\n\n## Requirements\n\nUpdate the server plugin to 3.1.0.4 along with the apps.",
+  "body": "3.1.0.5 is for people who run a server: automatic cleanup, a full view of\nSonarr and Radarr, and messages you design and send to somebody's screen.\nHere is everything new since 3.1.0.4.\n\n## New\n\n- Automatic cleanup (Jellyfin): rules of your own decide what may be removed,\n  by when it was watched, added or released, its size, rating, library, tags,\n  who asked for it, free disk space and more. It starts turned off, and a\n  practice mode shows what it would remove without deleting anything. Titles\n  wait 14 days first, unless you change that, and each run has limits.\n- Protection: mark a film, show, season or episode so it can't be removed, or\n  protect whole collections, playlists, libraries, tags, genres, people and\n  more. What you protect this way can also be kept safe from deletes by hand\n  in Jellyfin.\n- Leaving soon: viewers see what is about to go in a row on Home and in a note\n  on the title. You choose whether they can keep a title, ask to, or neither.\n- Sonarr and Radarr (Jellyfin): the whole view, for admins. A poster library\n  with filters and bulk editing, every series and film page, manual search and\n  import, add new, calendar, queue, history, blocklist, wanted, statistics,\n  system and settings.\n- Messages: send a viewer a pop-up they close, a small message in a corner or\n  a banner. Pick its color, icon, size, place and how long it stays, and see\n  how it will look on their screen first.\n\n## Good to know\n\n- Cleanup deletes files for good. Try the practice mode first, and look at the\n  preview before you turn it on.\n- People on an older version get your messages as plain text.\n- Adding indexers and download clients, and changing addresses and keys, stay\n  in Sonarr and Radarr.\n\n## Requirements\n\nUpdate the server plugin to 3.1.0.5 along with the apps. Automatic cleanup and\nthe Sonarr and Radarr view need the Jellyfin plugin.",
   "assets": [
     {
-      "name": "XDKNet_Linux_v3.1.0.4.AppImage",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.4/XDKNet_Linux_v3.1.0.4.AppImage",
-      "size": 182061560,
-      "sha256": "f19267ef1bdda671f16adc28950130276b15d0962f42638d93a7ae5789a11920"
+      "name": "XDKNet_Linux_v3.1.0.5.AppImage",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.AppImage",
+      "size": 183159288,
+      "sha256": "152de03ae0329ce490d9f421999472a0b444db442e058dd4d3963674e94a21be"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.4.deb",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.4/XDKNet_Linux_v3.1.0.4.deb",
-      "size": 157554840,
-      "sha256": "8f419d4dde04fb7cd0ae437492212d4dc3b63572731ccd1c8e7fc8a44bb2ab9d"
+      "name": "XDKNet_Linux_v3.1.0.5.deb",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.deb",
+      "size": 158459728,
+      "sha256": "94cdb3f4703dd9850a4205365b02c8ade181473a79a3783a87368289c315d0de"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.4.rpm",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.4/XDKNet_Linux_v3.1.0.4.rpm",
-      "size": 52981583,
-      "sha256": "4ad3463b695adaf328d425b2ae23d49c1ba9d7c220f0cbd2fd26b46bf9a92ece"
+      "name": "XDKNet_Linux_v3.1.0.5.rpm",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.rpm",
+      "size": 54173112,
+      "sha256": "f89089f3570c5f4c917a929bb94c77406fc87fadc61b497f0dd3fa641130d3e7"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.4.flatpak",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.4/XDKNet_Linux_v3.1.0.4.flatpak",
-      "size": 143025448,
-      "sha256": "4f0f227aeeab6b613ca42188c8fe8def2d8b41b00abe3bdd19e89d86324fe964"
+      "name": "XDKNet_Linux_v3.1.0.5.flatpak",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.flatpak",
+      "size": 143843592,
+      "sha256": "8b0964acd7d65eff2b336c4cf0e4ca91b1a76994531b0db8beced0310c334087"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.4.snap",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.4/XDKNet_Linux_v3.1.0.4.snap",
-      "size": 248016896,
-      "sha256": "3c7b936b1e28b57f8ab4c443a5a2a2cf824a8817de87cffea9277cde2d7f6b90"
+      "name": "XDKNet_Linux_v3.1.0.5.snap",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.snap",
+      "size": 249020416,
+      "sha256": "708e2515316b4a5344f5d803d6227d25f732b3e96d9c2f5184d709bbd24c2c05"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.4.tar.gz",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.4/XDKNet_Linux_v3.1.0.4.tar.gz",
-      "size": 196677309,
-      "sha256": "728d1fde80bc7e6731a1318d19a8bcda84220f0b97ed3a03ec3ed44be55fc063"
+      "name": "XDKNet_Linux_v3.1.0.5.tar.gz",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.tar.gz",
+      "size": 197881718,
+      "sha256": "a4b7a90072e9690aa9f949bbc1624dcd3ff7ff31f8f1236123b7f0a2a4dc583d"
     }
   ]
 }
