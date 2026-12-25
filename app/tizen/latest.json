@@ -1,15 +1,15 @@
 {
-  "tag_name": "v3.1.0.5",
-  "name": "Prismfin 3.1.0.5",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.5",
+  "tag_name": "v3.1.0.6",
+  "name": "Prismfin 3.1.0.6",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.6",
   "channel": "tizen",
-  "body": "3.1.0.5 is for people who run a server: automatic cleanup, a full view of\nSonarr and Radarr, and messages you design and send to somebody's screen.\nHere is everything new since 3.1.0.4.\n\n## New\n\n- Automatic cleanup (Jellyfin): rules of your own decide what may be removed,\n  by when it was watched, added or released, its size, rating, library, tags,\n  who asked for it, free disk space and more. It starts turned off, and a\n  practice mode shows what it would remove without deleting anything. Titles\n  wait 14 days first, unless you change that, and each run has limits.\n- Protection: mark a film, show, season or episode so it can't be removed, or\n  protect whole collections, playlists, libraries, tags, genres, people and\n  more. What you protect this way can also be kept safe from deletes by hand\n  in Jellyfin.\n- Leaving soon: viewers see what is about to go in a row on Home and in a note\n  on the title. You choose whether they can keep a title, ask to, or neither.\n- Sonarr and Radarr (Jellyfin): the whole view, for admins. A poster library\n  with filters and bulk editing, every series and film page, manual search and\n  import, add new, calendar, queue, history, blocklist, wanted, statistics,\n  system and settings.\n- Messages: send a viewer a pop-up they close, a small message in a corner or\n  a banner. Pick its color, icon, size, place and how long it stays, and see\n  how it will look on their screen first.\n\n## Good to know\n\n- Cleanup deletes files for good. Try the practice mode first, and look at the\n  preview before you turn it on.\n- People on an older version get your messages as plain text.\n- Adding indexers and download clients, and changing addresses and keys, stay\n  in Sonarr and Radarr.\n\n## Requirements\n\nUpdate the server plugin to 3.1.0.5 along with the apps. Automatic cleanup and\nthe Sonarr and Radarr view need the Jellyfin plugin.",
+  "body": "3.1.0.6 makes automatic cleanup easier to use, and lets an admin send people\ntheir Prismfin update. Here is everything new since 3.1.0.5.\n\n## New\n\n- Leaving soon list (Jellyfin): show only movies or only shows, and sort by\n  soonest, largest, newest or name.\n- Approve all, and Select all. Titles somebody asked to keep are left for you\n  to decide one by one.\n- Update someone's Prismfin: the dashboard shows which connected devices are\n  behind, and sends the update to one or all of them. It starts once nothing is\n  playing.\n- The dashboard, alerts and the live map show which Prismfin version a device\n  runs.\n- An app or web page that is never closed now says when there is an update.\n\n## Fixed\n\n- Automatic cleanup: an unused empty folder no longer keeps a whole library\n  from being checked.\n- A rule that finds nothing says why in one line, and a practice run works\n  while cleanup is off.\n- Messages: the Done and Send buttons stay above the keyboard on a phone.\n- Shorter texts in cleanup, messages, and Sonarr and Radarr.\n\n## Good to know\n\n- Approve is there for rules with \"Ask me before anything is removed\" on.\n- Devices on 3.1.0.5 or older can't start the update themselves. They show a\n  message asking to update.\n- Android asks the person to confirm the install. iPhone, iPad and Apple TV\n  update through TestFlight.\n\n## Requirements\n\nUpdate the server plugin to 3.1.0.6 along with the apps. Automatic cleanup and\nthe Sonarr and Radarr view need the Jellyfin plugin.",
   "assets": [
     {
-      "name": "Prismfin_Tizen_v3.1.0.5.tpk",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/Prismfin_Tizen_v3.1.0.5.tpk",
-      "size": 52043461,
-      "sha256": "046fe70a025ef4fb8d946ae3ebae1db414c577b058cb7856722c57a7342271cd"
+      "name": "Prismfin_Tizen_v3.1.0.6.tpk",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.6/Prismfin_Tizen_v3.1.0.6.tpk",
+      "size": 52054799,
+      "sha256": "06fcf21b82cf51995d57c42e1dd0926bd90cf5b40d1574b0ea5f10a14a1b59cf"
     }
   ]
 }

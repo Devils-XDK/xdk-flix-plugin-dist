@@ -1,45 +1,45 @@
 {
-  "tag_name": "v3.1.0.5",
-  "name": "Prismfin 3.1.0.5",
-  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.5",
+  "tag_name": "v3.1.0.6",
+  "name": "Prismfin 3.1.0.6",
+  "html_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/tag/v3.1.0.6",
   "channel": "linux",
-  "body": "3.1.0.5 is for people who run a server: automatic cleanup, a full view of\nSonarr and Radarr, and messages you design and send to somebody's screen.\nHere is everything new since 3.1.0.4.\n\n## New\n\n- Automatic cleanup (Jellyfin): rules of your own decide what may be removed,\n  by when it was watched, added or released, its size, rating, library, tags,\n  who asked for it, free disk space and more. It starts turned off, and a\n  practice mode shows what it would remove without deleting anything. Titles\n  wait 14 days first, unless you change that, and each run has limits.\n- Protection: mark a film, show, season or episode so it can't be removed, or\n  protect whole collections, playlists, libraries, tags, genres, people and\n  more. What you protect this way can also be kept safe from deletes by hand\n  in Jellyfin.\n- Leaving soon: viewers see what is about to go in a row on Home and in a note\n  on the title. You choose whether they can keep a title, ask to, or neither.\n- Sonarr and Radarr (Jellyfin): the whole view, for admins. A poster library\n  with filters and bulk editing, every series and film page, manual search and\n  import, add new, calendar, queue, history, blocklist, wanted, statistics,\n  system and settings.\n- Messages: send a viewer a pop-up they close, a small message in a corner or\n  a banner. Pick its color, icon, size, place and how long it stays, and see\n  how it will look on their screen first.\n\n## Good to know\n\n- Cleanup deletes files for good. Try the practice mode first, and look at the\n  preview before you turn it on.\n- People on an older version get your messages as plain text.\n- Adding indexers and download clients, and changing addresses and keys, stay\n  in Sonarr and Radarr.\n\n## Requirements\n\nUpdate the server plugin to 3.1.0.5 along with the apps. Automatic cleanup and\nthe Sonarr and Radarr view need the Jellyfin plugin.",
+  "body": "3.1.0.6 makes automatic cleanup easier to use, and lets an admin send people\ntheir Prismfin update. Here is everything new since 3.1.0.5.\n\n## New\n\n- Leaving soon list (Jellyfin): show only movies or only shows, and sort by\n  soonest, largest, newest or name.\n- Approve all, and Select all. Titles somebody asked to keep are left for you\n  to decide one by one.\n- Update someone's Prismfin: the dashboard shows which connected devices are\n  behind, and sends the update to one or all of them. It starts once nothing is\n  playing.\n- The dashboard, alerts and the live map show which Prismfin version a device\n  runs.\n- An app or web page that is never closed now says when there is an update.\n\n## Fixed\n\n- Automatic cleanup: an unused empty folder no longer keeps a whole library\n  from being checked.\n- A rule that finds nothing says why in one line, and a practice run works\n  while cleanup is off.\n- Messages: the Done and Send buttons stay above the keyboard on a phone.\n- Shorter texts in cleanup, messages, and Sonarr and Radarr.\n\n## Good to know\n\n- Approve is there for rules with \"Ask me before anything is removed\" on.\n- Devices on 3.1.0.5 or older can't start the update themselves. They show a\n  message asking to update.\n- Android asks the person to confirm the install. iPhone, iPad and Apple TV\n  update through TestFlight.\n\n## Requirements\n\nUpdate the server plugin to 3.1.0.6 along with the apps. Automatic cleanup and\nthe Sonarr and Radarr view need the Jellyfin plugin.",
   "assets": [
     {
-      "name": "XDKNet_Linux_v3.1.0.5.AppImage",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.AppImage",
-      "size": 183159288,
-      "sha256": "152de03ae0329ce490d9f421999472a0b444db442e058dd4d3963674e94a21be"
+      "name": "XDKNet_Linux_v3.1.0.6.AppImage",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.6/XDKNet_Linux_v3.1.0.6.AppImage",
+      "size": 183183864,
+      "sha256": "03c55d09211a5430ccce44378175130bf113229cdfd5b1dc74eff5e01b328c4b"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.5.deb",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.deb",
-      "size": 158459728,
-      "sha256": "94cdb3f4703dd9850a4205365b02c8ade181473a79a3783a87368289c315d0de"
+      "name": "XDKNet_Linux_v3.1.0.6.deb",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.6/XDKNet_Linux_v3.1.0.6.deb",
+      "size": 158507264,
+      "sha256": "15cc7e5fb2e9ae38065ddffe03ed23277de23d075aad399cb912e4f618501c08"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.5.rpm",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.rpm",
-      "size": 54173112,
-      "sha256": "f89089f3570c5f4c917a929bb94c77406fc87fadc61b497f0dd3fa641130d3e7"
+      "name": "XDKNet_Linux_v3.1.0.6.rpm",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.6/XDKNet_Linux_v3.1.0.6.rpm",
+      "size": 54208096,
+      "sha256": "a9d746a79053239fc82abfe1b953048f842e0d0eb17a5dc3451ed7ac9aaa2972"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.5.flatpak",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.flatpak",
-      "size": 143843592,
-      "sha256": "8b0964acd7d65eff2b336c4cf0e4ca91b1a76994531b0db8beced0310c334087"
+      "name": "XDKNet_Linux_v3.1.0.6.flatpak",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.6/XDKNet_Linux_v3.1.0.6.flatpak",
+      "size": 143785664,
+      "sha256": "7e56a09b894916c8f85580aef51b1e410a96abfe5c310135537aa07955574a6c"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.5.snap",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.snap",
-      "size": 249020416,
-      "sha256": "708e2515316b4a5344f5d803d6227d25f732b3e96d9c2f5184d709bbd24c2c05"
+      "name": "XDKNet_Linux_v3.1.0.6.snap",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.6/XDKNet_Linux_v3.1.0.6.snap",
+      "size": 249044992,
+      "sha256": "679fa4ff137e32e129a466aea20c2b432ac32ea59607048776dbcc97732b11bd"
     },
     {
-      "name": "XDKNet_Linux_v3.1.0.5.tar.gz",
-      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.5/XDKNet_Linux_v3.1.0.5.tar.gz",
-      "size": 197881718,
-      "sha256": "a4b7a90072e9690aa9f949bbc1624dcd3ff7ff31f8f1236123b7f0a2a4dc583d"
+      "name": "XDKNet_Linux_v3.1.0.6.tar.gz",
+      "browser_download_url": "https://github.com/Devils-XDK/xdk-flix-plugin-dist/releases/download/v3.1.0.6/XDKNet_Linux_v3.1.0.6.tar.gz",
+      "size": 197919661,
+      "sha256": "0879c832f17bd8e3674bace2292ab403bbf12d88dacb8f7a9c78820c5e184060"
     }
   ]
 }
